@@ -1,0 +1,14 @@
+[Unit]
+Description=Coletor de tempo de estudo em C++
+After=default.target
+
+[Service]
+Type=simple
+ExecStart=%h/.local/opt/estudos-cpp/bin/estudos daemon
+Restart=on-failure
+RestartSec=3
+TimeoutStopSec=20
+KillSignal=SIGTERM
+
+[Install]
+WantedBy=default.target
