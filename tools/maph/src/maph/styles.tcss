@@ -1,0 +1,90 @@
+Screen {
+    background: black;
+    color: white;
+}
+
+#shell {
+    height: 1fr;
+    border: heavy yellow;
+    background: black;
+    padding: 0;
+}
+
+#shell.-title-color {
+    color: yellow;
+}
+
+#main {
+    height: 1fr;
+}
+
+#tree {
+    width: 40;
+    background: black;
+    color: white;
+    scrollbar-color: yellow;
+    scrollbar-background: black;
+    border-right: solid $primary-background;
+}
+
+#tree .directory-tree--folder {
+    color: yellow;
+    text-style: bold;
+}
+
+#tree .directory-tree--file {
+    color: skyblue;
+}
+
+#tree .directory-tree--extension {
+    color: skyblue;
+}
+
+#tree > .tree--cursor {
+    background: yellow;
+    color: black;
+    text-style: bold;
+}
+
+#tree:focus > .tree--cursor {
+    background: yellow;
+    color: black;
+}
+
+#info {
+    width: 1fr;
+    background: black;
+    color: white;
+    padding: 1 2;
+}
+
+#search {
+    dock: bottom;
+}
+
+Footer {
+    background: black;
+}
+
+FooterKey {
+    background: black;
+}
+
+FooterKey .footer-key--key {
+    background: yellow;
+    color: black;
+    text-style: bold;
+}
+
+FooterKey .footer-key--description {
+    background: black;
+    color: cyan;
+}
+
+FooterKey:hover {
+    background: black;
+}
+
+HelpScreen {
+    background: black 60%;
+}
